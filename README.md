@@ -40,7 +40,7 @@ e22_lora/
 ```
 Установка и сборка
 Клонируйте репозиторий и перейдите в директорию модуля:
-cd C:\Users\IcyGH\Desktop\Proecti\433MG\crypto_project
+cd C:\Users\Имя пользователя\Desktop\Proecti\433MG\crypto_project
 cd e22_lora
 Создайте директорию сборки:
 mkdir build
